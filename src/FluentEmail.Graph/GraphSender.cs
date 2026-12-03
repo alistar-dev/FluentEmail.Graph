@@ -29,11 +29,11 @@ public class GraphSender : ISender
 
     public GraphSender(GraphSenderOptions options)
     {
-        ClientSecretCredential spn = new (
+        ClientSecretCredential spn = new(
             options.TenantId,
             options.ClientId,
             options.Secret);
-        this.graphClient = new (spn);
+        this.graphClient = new(spn);
     }
 
     public GraphSender(GraphServiceClient graphClient)
