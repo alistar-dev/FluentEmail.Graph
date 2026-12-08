@@ -2,16 +2,14 @@ name: Publish
 
 on:
   workflow_dispatch:
-
-permissions:
-  id-token: write  # enable GitHub OIDC token issuance for this job
-
+  
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
       contents: read
       packages: write
+      id-token: write  # enable GitHub OIDC token issuance for this job
 
     env:
       DOTNET_NOLOGO: true
