@@ -77,8 +77,9 @@ Adding attachments? Then the `Mail.ReadWrite` permissions is also required.
 
 ## Release
 
-Create new release with creation of new tag on main branch.
+Create a GitHub release with a new tag on the `main` branch. The
+[publish workflow](https://github.com/alistar-dev/FluentEmail.Graph/actions/workflows/publish.yml)
+will run automatically and push the package to GitHub Packages and nuget.org.
 
-Start [publish](https://github.com/alistar-dev/FluentEmail.Graph/actions/workflows/publish.yml) manually, for the new tag.
-This will push the package to github and nuget.org
+The workflow can also be started manually when needed.
 
