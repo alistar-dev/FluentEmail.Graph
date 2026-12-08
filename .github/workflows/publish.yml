@@ -3,7 +3,8 @@ name: Publish
 on:
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  id-token: write  # enable GitHub OIDC token issuance for this job
 
 jobs:
   build:
@@ -40,6 +41,13 @@ jobs:
       - name: 📦 Pack
         run: dotnet pack ./src/FluentEmail.Graph/FluentEmail.Graph.csproj -c Release -o ./artifacts --no-build
 
+      # Get a short-lived NuGet API key
+      - name: NuGet login (OIDC → temp API key)
+        uses: NuGet/login@e12aa70ccb4d344b799c19f5ceef68a8fb96164d
+        id: login
+        with:
+          user: ${{ secrets.NUGET_USERNAME }}
+  
       - name: 🔑 Add GitHub packages to nuget sources
         run: |
           dotnet nuget add source \
@@ -52,4 +60,4 @@ jobs:
       - name: 🚀 Push package to Github and NuGet
         run: |
           dotnet nuget push "./artifacts/*.nupkg" --source "github" --api-key ${{ secrets.GITHUB_TOKEN }}
-          dotnet nuget push "./artifacts/*.nupkg" --source "https://api.nuget.org/v3/index.json" --api-key "${{secrets.NUGET_API_KEY}}"
+          dotnet nuget push "./artifacts/*.nupkg" --source "https://api.nuget.org/v3/index.json" --api-key "${{steps.login.outputs.NUGET_API_KEY}}"
