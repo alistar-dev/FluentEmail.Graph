@@ -83,3 +83,6 @@ will run automatically and push the package to GitHub Packages and nuget.org.
 
 The workflow can also be started manually when needed.
 
+## Testing
+
+Run `dotnet test` with the .NET 10 SDK or later. Tests use MSTest and Microsoft Testing Platform.

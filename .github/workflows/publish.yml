@@ -35,8 +35,8 @@ jobs:
       - name: 🔨 Build
         run: dotnet build --configuration Release --no-restore
 
-      # #    - name: Test
-      # #      run: dotnet test --no-restore --verbosity normal
+#      - name: 🧪 Test
+#        run: dotnet test --project ./tests/FluentEmail.Graph.Tests/FluentEmail.Graph.Tests.csproj --configuration Release --no-build
 
       - name: 📦 Pack
         run: dotnet pack ./src/FluentEmail.Graph/FluentEmail.Graph.csproj -c Release -o ./artifacts --no-build
