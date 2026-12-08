@@ -63,6 +63,7 @@ v2.1 Added support for Inline images
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
+        <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.19.0" />
     </ItemGroup>
 
 </Project>
