@@ -69,8 +69,8 @@
       },
       "Microsoft.Bcl.Cryptography": {
         "type": "Transitive",
-        "resolved": "10.0.2",
-        "contentHash": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw=="
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       },
       "Microsoft.Extensions.Configuration": {
         "type": "Transitive",
@@ -564,6 +564,7 @@
         "dependencies": {
           "Azure.Core": "[1.65.0, )",
           "Azure.Identity": "[1.21.0, )",
+          "Microsoft.Bcl.Cryptography": "[10.0.16, )",
           "Microsoft.Graph": "[6.12.0, )",
           "System.IdentityModel.Tokens.Jwt": "[8.25.0, )",
           "jcamp.FluentEmail.Core": "[5.0.0, )"
