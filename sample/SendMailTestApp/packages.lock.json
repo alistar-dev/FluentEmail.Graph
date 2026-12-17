@@ -330,8 +330,8 @@
       },
       "Microsoft.Graph": {
         "type": "Transitive",
-        "resolved": "6.12.0",
-        "contentHash": "zyUHvEGB+igX8V2iyPg2UGbQ1ZMOAm/R5lmzC3PKUftDbJdvoPgmX0NxolN9eRQs/5isTR/kSPvitkzbfN2uhw==",
+        "resolved": "6.13.0",
+        "contentHash": "2e1M6dS5Zp8A5ksqN5ASPXsZUIBkoCiVrhq98TJXRKKYs7+AwNa+8ZYhxYCNiaQcDVDsVWMTYgLDaSJQPMDoIg==",
         "dependencies": {
           "Microsoft.Graph.Core": "4.0.1"
         }
@@ -564,7 +564,7 @@
         "dependencies": {
           "Azure.Core": "[1.65.0, )",
           "Azure.Identity": "[1.21.0, )",
-          "Microsoft.Graph": "[6.12.0, )",
+          "Microsoft.Graph": "[6.13.0, )",
           "System.IdentityModel.Tokens.Jwt": "[8.25.0, )",
           "jcamp.FluentEmail.Core": "[5.0.0, )"
         }
